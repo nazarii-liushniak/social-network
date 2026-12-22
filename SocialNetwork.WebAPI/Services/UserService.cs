@@ -37,7 +37,7 @@ public class UserService(
         {
             shortProfiles = shortProfiles.SkipLast(1).ToList();
 
-            var lastShortProfile = shortProfiles.Last();
+            var lastShortProfile = shortProfiles[^1];
             nextCursor = CursorHelper.GenerateCursor(lastShortProfile.Timestamp, lastShortProfile.Id);
         }
 
@@ -187,7 +187,7 @@ public class UserService(
         {
             shortProfiles = shortProfiles.SkipLast(1).ToList();
 
-            var lastShortProfile = shortProfiles.Last();
+            var lastShortProfile = shortProfiles[^1];
             nextCursor = CursorHelper.GenerateCursor(lastShortProfile.Timestamp, lastShortProfile.Id);
         }
 
@@ -220,7 +220,7 @@ public class UserService(
         {
             shortProfiles = shortProfiles.SkipLast(1).ToList();
 
-            var lastShortProfile = shortProfiles.Last();
+            var lastShortProfile = shortProfiles[^1];
             nextCursor = CursorHelper.GenerateCursor(lastShortProfile.Timestamp, lastShortProfile.Id);
         }
         
